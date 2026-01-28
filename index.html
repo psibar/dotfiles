@@ -43,6 +43,7 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+            text-fill-color: transparent;
         }
 
         nav {
@@ -184,6 +185,11 @@
             color: #764ba2;
         }
 
+        .copyright {
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+
         @media (max-width: 768px) {
             header h1 {
                 font-size: 1.8em;
@@ -223,6 +229,7 @@
             </nav>
         </header>
 
+        <main>
         <section class="hero" id="home">
             <h2>Willkommen auf unserer modernen Webseite</h2>
             <p>Entdecken Sie eine wunderschön gestaltete, responsive HTML-Seite mit modernem Design und ansprechenden Inhalten.</p>
@@ -266,18 +273,19 @@
                 <p>Sanfte Hover-Effekte und Übergänge machen die Nutzererfahrung angenehm und intuitiv.</p>
             </div>
         </section>
+        </main>
 
         <footer id="contact">
             <p><strong>Kontaktieren Sie uns</strong></p>
             <p>Beispiel Straße 123, 12345 Musterstadt</p>
             <p>E-Mail: info@beispiel.de | Telefon: +49 123 456789</p>
             <div class="social-links">
-                <a href="#" title="GitHub">🐙</a>
-                <a href="#" title="Twitter">🐦</a>
-                <a href="#" title="LinkedIn">💼</a>
-                <a href="#" title="Instagram">📷</a>
+                <a href="#" title="GitHub" aria-label="GitHub">🐙</a>
+                <a href="#" title="Twitter" aria-label="Twitter">🐦</a>
+                <a href="#" title="LinkedIn" aria-label="LinkedIn">💼</a>
+                <a href="#" title="Instagram" aria-label="Instagram">📷</a>
             </div>
-            <p style="margin-top: 20px; font-size: 0.9em;">&copy; 2026 Moderne Webseite. Alle Rechte vorbehalten.</p>
+            <p class="copyright">&copy; 2026 Moderne Webseite. Alle Rechte vorbehalten.</p>
         </footer>
     </div>
 </body>
